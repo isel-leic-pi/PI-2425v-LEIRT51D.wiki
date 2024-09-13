@@ -1,6 +1,6 @@
 ## ISEL - Programação na Internet
 ### LEIRT51D - Inverno de 2024/2025
-Aulas de Programação na Inteernet turma LEIRT51D no inverno de 2024/2025
+Aulas de Programação na Internet turma LEIRT51D no inverno de 2024/2025
 
 * [Sumários](Sumários)
 * [Avaliação](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Evaluation)
