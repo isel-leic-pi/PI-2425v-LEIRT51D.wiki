@@ -1,6 +1,6 @@
 ## ISEL - Programação na Internet
-### LEIC32D - Inverno de 2024/2025
-Aulas de Introdução à Programação na Web da turma LEIC32D no inverno de 2022/2023
+### LEIRT51D - Inverno de 2024/2025
+Aulas de Programação na Inteernet turma LEIRT51D no inverno de 2024/2025
 
 * [Sumários](Sumários)
 * [Avaliação](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Evaluation)
