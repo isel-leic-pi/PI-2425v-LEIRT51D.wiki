@@ -169,6 +169,11 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Exemplo de bloqueio da thread principal Node.js
 - _callback_ `(err, data) => {...}`
 
+---
+**Recursos**
+ - [Mocha](https://mochajs.org)
+ - [Chai](https://www.chaijs.com)
+
 # Aula Prática - Promises - 30/9/2024
 
 - Modelos assíncronos:
@@ -183,5 +188,54 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Exemplo de leitura dum ficheiro
   - Modo assíncrono com callback
   - Modo assíncrono com `Promise
+
+# URIs e Introdução ao protocolo HTTP - 4/10/2024
+
+---
+
+- URI (Uniform Resource Identifier) - Identificador único de um recurso
+  - URN (Uniform Resource Name) - Identifica o recurso por nome
+  - URL ( Uniform Resource Locator) - Identifica o recurso indicando a forma de acesso e a sua localização
+
+- URL
+  - Sintaxe:
+
+  ``` url
+
+  URL = scheme:[//[userinfo@]host[:port]]path[?query][#fragment]
+
+  ```
+
+---
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+
+- Demonstração de pedidos GET e resposta HTTP;
+
+- Gamas de códigos de estado HTTP:
+  - 1xx - Resposta informativa
+    - Mais relevantes: 100
+  - 2xx - Sucesso
+    - Mais relevantes: 200 e 201
+  - 3xx - Redirecionamento
+    - Mais relevantes: 301 e 302
+  - 4xx - Erro de cliente
+    - Mais relevantes: 400, 403 e 404
+  - 500 - Erro no servidor
+    - 500, 502 e 504
+
+- Pedidos HTTP GET usando Promises 
+
+**Recursos**
+
+- [Promise](https://devdocs.io/javascript-promise/)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7 - Simplifying Code Flows with Promises
+
   
 
