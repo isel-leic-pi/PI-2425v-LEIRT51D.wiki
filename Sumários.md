@@ -189,7 +189,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Modo assíncrono com callback
   - Modo assíncrono com `Promise
 
-# URIs e Introdução ao protocolo HTTP - 4/10/2024
+---
+**Recursos**
+ - [Eloquent Javascript - Capitulo 11 até aos geradores](https://eloquentjavascript.net/11_async.html)
 
 ---
 
