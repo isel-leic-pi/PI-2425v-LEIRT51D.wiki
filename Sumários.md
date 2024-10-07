@@ -191,7 +191,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 **Recursos**
- - [Eloquent Javascript - Capitulo 11 até aos geradores](https://eloquentjavascript.net/11_async.html)
+ - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
 ---
 
