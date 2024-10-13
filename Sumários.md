@@ -233,6 +233,153 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Pedidos HTTP GET usando Promises 
 
+#Promises, World Wide Web, URIs, Protocolo HTTP - 14/9/2024
 
+- Interface de `Promise`
   
+  - Criação de uma Promise resolvida: `Promise.resolve`
+  - Criação de uma Promise rejeitada: `Promise.reject`
+  - Criação de uma Promise que se resolve quando todas as promises passadas como argumento estiverem resolvidas: `Promise.all()`
+
+---
+
+**Recursos**
+
+- [Promise](https://devdocs.io/javascript-promise/)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7 - Simplifying Code Flows with Promises
+
+## Async/Await
+
+  - `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
+  - O código que fica a seguir a um `await` é executado na continuação da Promise
+  - `await`só pode ser chamado em funções `async`
+  - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
+
+## World Wide Web, URIs, Protocolo HTTP (Continuação)
+
+- _World Wide Web_
+  - Perspetiva Histórica
+  - Princípios da _World Wide Web_
+    - Identificação - URI
+    - Interação - HTTP
+    - Formatos - HTML, Json, Texto, etc.
+
+- Revisão sobre URIs
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+  - Sintaxe de um pedido HTTP:
+    `<Request Line>\r\n`
+    `[<HeaderFields>\r\n]+`
+    `\r\n`
+    - `Request Line: <RequestMethod> <Uri> <HttpVersion>`
+      - RequestMethod: 'GET´| ´POST` | `PUT` | `DELETE`, ...
+      - Uri: Uri absoluto para o recurso ou apenas a componente da _path_ e seguintes
+      - HTTP/1.1
+    - HeaderFields: Pares `<Name>: <Value>`
+      - Headers pedido: _Host_, _Accept_, Cookie, etc
+      - Headers resposta: _Server_, _Set-Cookie_, _Cache-Control_
+      - Headers entidade (podem ser usados nos pedidos e respostas): _Content-Type_, _Content-Length_, _Content_Encoding_
+    - Corpo da pedido (aka. *body* or *payload*), caso exista
+
+- Sintaxe de uma resposta HTTP:
+  - `Response Line: <HttpVersion> <StatusCode> <StatusMessage>`
+  - `[<HeaderFields>\r\n]+`
+  - Corpo da resposta (aka. *body* or *payload*), caso exista
+
+- Pedidos e resposta HTTP via _telnet_:
+  
+``` http
+    > set crlf
+    > open www.isel.pt 80
+    > uma vez crlf 
+    > GET / HTTP/1.1
+    > Host: www.isel.pt
+    > duas vezes crlf
+
+    HTTP/1.1 303 See Other
+    Content-Type: text/html; charset=UTF-8
+    Location: https://www.isel.pt/
+    Server: Microsoft-IIS/8.5
+    Date: Mon, 01 Nov 2021 17:48:58 GMT
+    Content-Length: 143
+
+    <head><title>Document Moved</title></head>
+    <body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</a></body>
+```
+
+- Demonstração de pedidos e resposta HTTP via _curl_, _browser_ e Postman;
+
+- Métodos HTTP 
+  - GET 
+  - PUT 
+  - DELETE 
+  - POST 
+
+- Classificação dos métodos HTTP:
+
+|Método   | Seguro   | Idempotente  |
+|---------|----------|--------------|
+| GET     |    v     |   v          | 
+| PUT     |          |   v          |
+| DELETE  |          |   v          |
+| POST    |          |              |
+
+- Seguro
+
+  _Request methods are considered “safe” if their defined semantics are essentially read-only; i.e., the client does not request, and does not expect, any state change on the origin server as a result of applying a safe method to a target resource._
+
+- Idempotente
+
+  _A request method is considered “idempotent” if the intended effect on the server of multiple identical requests with that method is the same as the effect for a single such request._
+
+- Headers
+  - Accept
+  - Content-type - text/html, text/plain, application/json, application/x-www-form-urlencoded, etc.
+  - Content-Length
+  - Authorizaton
+  - etc.
+---
+
+ElasticSearch Web API
+
+- ElasticSearch - _schema-free_ + RESTful + NoSQL
+- ElasticSearch - Armazena e indexa documentos JSON via HTTP
+- _run_: `> elasticsearch`
+- RESTFull API
+- Elastic - Recursos = Documentos JSON
+- Documentos JSON URI = `elastic host``/``indice``/``type`
+   - `curl http://localhost:9200/_cat/indices` -- listar índices
+   - `curl http://localhost:9200/_all` -- detalhes de todos os índice
+   - `curl http://localhost:9200/books` -- detalhes de um índice, e.g. `books`
+   - `curl http://localhost:9200/books/_search` -- listar documentos de um índice, e.g. `books`
+   - `curl http://localhost:9200/books/_doc/b01` -- detalhes de um documento com `_id` = `b01`
+- Manipular: 
+  - `curl -X PUT http://localhost:9200/books` -- Criar um índice, e.g. `books`
+  - `curl -X DELETE http://localhost:9200/books` -- Apagar índice
+  - `curl -X DELETE http://localhost:9200/books/_doc/b01` -- Apagar o documento com `_id` = `b01`
+  - `curl -X POST` versus `PUT` para criar um documento.
+
+```curl
+> curl -X PUT --data '{ "name" : "Filipe" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc/b01
+> curl -X POST --data '{ "name" : "Joao" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc
+```
+
+---
+
+**Recursos**
+
+- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+- [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
+- [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+- [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
+
+
+
 
