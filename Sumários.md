@@ -233,7 +233,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Pedidos HTTP GET usando Promises 
 
-#Promises, World Wide Web, URIs, Protocolo HTTP - 14/9/2024
+# Promises, World Wide Web, URIs, Protocolo HTTP - 14/9/2024
 
 - Interface de `Promise`
   
