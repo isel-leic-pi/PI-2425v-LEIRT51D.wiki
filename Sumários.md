@@ -346,7 +346,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - etc.
 ---
 
-ElasticSearch Web API
+**Recursos**
+
+- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+- [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
+- [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
+# ElasticSearch Web API - 18/10/2024
 
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -374,12 +381,13 @@ ElasticSearch Web API
 
 **Recursos**
 
-- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
-- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
-- [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
-- [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
 
 
 
+
+
+
+
+  
