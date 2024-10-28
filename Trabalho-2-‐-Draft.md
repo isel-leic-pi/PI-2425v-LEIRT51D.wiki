@@ -143,7 +143,7 @@ The server application development methodology must be as follows and in this or
  5. Implement application services in foccacia-services.mjs module.
 
 
-- Follow an approach similar to the one used in `foccacia-web-api.mjs` in the development of the features of this module and respective unit tests.
+- Follow an approach similar to the one used in `foccacia-web-api.js` in the development of the features of this module and respective unit tests.
 - `foccacia-services.js` module unit tests must be run without access to the API Football (`fapi-teams-data.js`). That is, create a mock for that access.
 
 
