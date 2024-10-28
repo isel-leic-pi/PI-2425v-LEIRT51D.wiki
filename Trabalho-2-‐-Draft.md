@@ -68,14 +68,14 @@ Develop a web application that provides a web API that follows current principal
 
 
 - Search teams by name 
-- Search leagues by team 
+- Search leagues of team, by team id 
 - Manage favorite teams groups
  - Create group providing its name and description
  - Edit group by changing its name and description
  - List all groups
  - Delete a group
  - Get the details of a group, with its name and description and the list of its teams.
- - Add a team to a group (params - teamId, leagueId and season )
+ - Add a team to a group ( teamId, leagueId and season )
  - Remove a team from a group
 - Create new user, given its username
  For all group operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string, obtained from the `crypto.randomUUID()` method.
@@ -148,7 +148,7 @@ The server application development methodology must be as follows and in this or
 6. Implement data access modules:
 
 
-- <code>`fapi-teams-data.mjs`</code> - access to the API Football.
-- <code>`foccacia-data-mem.mjs`</code> - access groups data.
+- <code>`fapi-teams-data.js`</code> - access to the API Football.
+- <code>`foccacia-data-mem.js`</code> - access groups data.
 
 
