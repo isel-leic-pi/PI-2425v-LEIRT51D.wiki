@@ -50,7 +50,7 @@ The development will be carried out incrementally, necessarily involving several
 The development of the FOCCACIA application has 3 development cycles, phased in three parts (Part 1, Part 2 and Part 3). For each one, the deadline for delivering the solution will be defined, and it will be a non-negotiable requirement.
 
 
-For each FOCCACIA functionality, the corresponding HTTP *endpoint- must be defined. The description of the application API (i.e all application endpoints) must appear on the repository in an [OpenAPI](https://oai.github.io/Documentation/specification.html) file, named `docs/foccacia-api-spec.json` (or .yml). The repository must also contain the Postman collection export, with the requests that validate the API, in a file named `docs/foccacia-api-test.json`.
+For each FOCCACIA functionality, the corresponding HTTP *endpoint- must be defined. The description of the application API (i.e all application endpoints) must appear on the repository in an [OpenAPI](https://oai.github.io/Documentation/specification.html) file, named `docs/foccacia-api-spec.json` (or .yml). The repository must also contain HTTP file, with the requests that validate the API, in a file named `docs/foccacia-api-requests.http`.
 
 
 Summary of the artifacts to be submitted upon delivery:
