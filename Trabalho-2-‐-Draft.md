@@ -16,7 +16,7 @@ Winter Semester of 2024/2025 – <strong>2nd practical assignment - FOCCACIA - P
 # Delivery
 
 
-### **Due date for this assignment: 02/12/2023-23h59**
+### **Due date for this assignment: -23h59**
 
 
 ### **Delivery method**
