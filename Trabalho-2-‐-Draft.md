@@ -136,12 +136,11 @@ The server application development methodology must be as follows and in this or
 3. Implement the server application input module: <code>foccacia-server.js</code>. For this module it is not necessary to create unit tests, since it must not implement any logic other than receiving some arguments from the command line (configuration), registering routes and starting the web server. This module can be built as each route in foccacia-web-api.js is implemented.
 4. In the <code>foccacia-web-api.js</code> module implement the API routes one by one.
  
-- For each route implemented, use Postman tests to verify the correct functioning of that route.
+- For each route implemented, use REST Client to verify the correct functioning of that route.
 - Only move on to implementing the next route when the previous one is fully implemented and tested.
-- For each route, create a request in the Postman collection that validates it.
+- For each route, create a request in the REST Client file that validates it.
 - In this phase of the implementation of the module <code>foccacia-web-api.js</code> **use local data (*mock- of <code>foccacia-services.js</code>)**, that is, testing must be performed without access to the API Football or memory storage.
  5. Implement application services in foccacia-services.js module.
-
 
 - Follow an approach similar to the one used in `foccacia-web-api.js` in the development of the features of this module and respective unit tests.
 - `foccacia-services.js` module unit tests must be run without access to the API Football (`fapi-teams-data.js`). That is, create a mock for that access.
