@@ -113,7 +113,7 @@ The server application must consist of <u>at least</u> 5 Node modules:
 - <code>foccacia-server.js</code> - file that constitutes the entry point to the server application
 - <code>foccacia-web-api.js</code> - implementation of the HTTP routes that make up the REST API of the web application
 - <code>foccacia-services.js</code> - implementation of the logic of each of the application's functionalities
-- <code>fapi-teams-data.js</code> - access to the Tickermaster API.
+- <code>fapi-teams-data.js</code> - access to the API-Football.
 - <code>foccacia-data-mem.js</code> - access to foccacia data (groups and users), in this version stored in memory .
 
 
