@@ -67,15 +67,17 @@ Summary of the artifacts to be submitted upon delivery:
 Develop a web application that provides a web API that follows current principals of current Web the REST principles, with responses in JSON format and that supports the following features:
 
 
-- Search teams by name 
-- Search leagues of team, by team id 
+- Search clubs by name (using URI https://v3.football.api-sports.io/teams?name=<TeamName>
+- Search all leagues by team (using URI https://v3.football.api-sports.io/leagues?team=<teamId>
+
+
 - Manage favorite teams groups
  - Create group providing its name and description
  - Edit group by changing its name and description
  - List all groups
  - Delete a group
- - Get the details of a group, with its name and description and the list of its teams.
- - Add a team to a group ( teamId, leagueId and season )
+ - Get the details of a group, with its name and description and the list of its teams with Team and Stadium names, league name and Season.
+ - Add a team, in a given league and season for a group
  - Remove a team from a group
 - Create new user, given its username
  For all group operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string, obtained from the `crypto.randomUUID()` method.
