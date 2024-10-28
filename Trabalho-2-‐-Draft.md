@@ -40,7 +40,7 @@ The assignment should be delivered in this repository, by creating a tag called 
 # Introduction
 
 
-The practical component evaluation for this course will be carried out based on the FOCCACIA (FOotball Complete Clubs Api and Chelas Internat Application), to be developed throughout the semester. This application provides access, through a web interface (hypermedia), using the information provided by the [API Football](https://www.api-football.com/).
+The practical component evaluation for this course will be carried out based on the FOCCACIA (Football Complete Clubs Api and Chelas Internet Application), to be developed throughout the semester. This application provides access, through a web interface (hypermedia), using the information provided by the [API Football](https://www.api-football.com/).
 To access this API, each student must request the API key that identifies the student application's requests. That key must be included in the header `x-apisports-key` of each HTTP request. The description of the necessary steps to create the token are described [here](https://www.api-football.com/documentation-v3#section/Introduction). Note that this is a free API, and therefore it has [rate limits](https://www.api-football.com/pricing) for your requests. Be sure you understand and comply to these limits.
 
 
