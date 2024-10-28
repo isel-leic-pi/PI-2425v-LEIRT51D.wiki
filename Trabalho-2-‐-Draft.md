@@ -72,13 +72,13 @@ Develop a web application that provides a web API that follows current principal
 
 
 - Manage favorite teams groups
- - Create group providing its name and description
- - Edit group by changing its name and description
- - List all groups
- - Delete a group
- - Get the details of a group, with its name and description and the list of its teams with Team and Stadium names, league name and Season.
- - Add a team, in a given league and season for a group
- - Remove a team from a group
+  - Create group providing its name and description
+  - Edit group by changing its name and description
+  - List all groups
+  - Delete a group
+  - Get the details of a group, with its name and description and the list of its teams with Team and Stadium names, league name and Season.
+  - Add a team, in a given league and season for a group
+  - Remove a team from a group
 - Create new user, given its username
  For all group operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string, obtained from the `crypto.randomUUID()` method.
 
@@ -139,12 +139,12 @@ The server application development methodology must be as follows and in this or
 - For each route implemented, use Postman tests to verify the correct functioning of that route.
 - Only move on to implementing the next route when the previous one is fully implemented and tested.
 - For each route, create a request in the Postman collection that validates it.
-- In this phase of the implementation of the module <code>foccacia-web-api.mjs</code> **use local data (*mock- of <code>foccacia-services.mjs</code>)**, that is, testing must be performed without access to the API Football or memory storage.
+- In this phase of the implementation of the module <code>foccacia-web-api.js</code> **use local data (*mock- of <code>foccacia-services.js</code>)**, that is, testing must be performed without access to the API Football or memory storage.
  5. Implement application services in foccacia-services.mjs module.
 
 
 - Follow an approach similar to the one used in `foccacia-web-api.mjs` in the development of the features of this module and respective unit tests.
-- `foccacia-services.mjs` module unit tests must be run without access to the API Football (`fapi-teams-data.mjs`). That is, create a mock for that access.
+- `foccacia-services.js` module unit tests must be run without access to the API Football (`fapi-teams-data.js`). That is, create a mock for that access.
 
 
 6. Implement data access modules:
