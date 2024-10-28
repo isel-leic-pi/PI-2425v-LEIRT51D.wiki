@@ -110,11 +110,11 @@ All PUT and POST requests must send their data (except unique resource identifie
 The server application must consist of <u>at least</u> 5 Node modules:
 
 
-- <code>foccacia-server.mjs</code> - file that constitutes the entry point to the server application
-- <code>foccacia-web-api.mjs</code> - implementation of the HTTP routes that make up the REST API of the web application
-- <code>foccacia-services.mjs</code> - implementation of the logic of each of the application's functionalities
-- <code>fapi-teams-data.mjs</code> - access to the Tickermaster API.
-- <code>foccacia-data-mem.mjs</code> - access to foccacia data (groups and users), in this version stored in memory .
+- <code>foccacia-server.js</code> - file that constitutes the entry point to the server application
+- <code>foccacia-web-api.js</code> - implementation of the HTTP routes that make up the REST API of the web application
+- <code>foccacia-services.js</code> - implementation of the logic of each of the application's functionalities
+- <code>fapi-teams-data.js</code> - access to the Tickermaster API.
+- <code>foccacia-data-mem.js</code> - access to foccacia data (groups and users), in this version stored in memory .
 
 
 The dependencies between these modules are as follows:
