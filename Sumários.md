@@ -422,9 +422,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Estrutura base de um Documento HTML:
     - `<!DOCTYPE html>`
     - `<html>`
-    - `<body>`
     - `<head>`
-    - `<meta charset="utf-8">`
+    - `<body>`
   - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
   - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
   - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
