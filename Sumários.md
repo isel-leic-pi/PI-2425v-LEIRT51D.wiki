@@ -449,11 +449,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - Content-Type: application/x-www-form-urlencoded
  - `express.urlencoded` middleware 
  - Post/Redirect/Get - ver tasks-web-ui.js
- - Testes de integração
-   - supertest - npm install supertest --save-dev
-   - tasks-api.test.js
- - Aula Prática
-
+ 
 # Cascading Style Sheets
 
 - `express.static` - serve conteúdos estático
