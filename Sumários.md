@@ -413,7 +413,105 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Express](https://expressjs.com)
 
+# Linguagem HTML
 
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura base de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+# Handlebars
+
+- npm install hbs
+- Handlebars templates
+  - `view`
+  - `model` 
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+  - Integração com Express - ver módulo server.js
+
+- Implementação do módulo tasks-web-ui.js
+
+**Recursos**
+
+[Handlebars](https://github.com/pillarjs/hbs)
+
+- HTML Forms
+ - Content-Type: application/x-www-form-urlencoded
+ - `express.urlencoded` middleware 
+ - Post/Redirect/Get - ver tasks-web-ui.js
+ - Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
+ - Aula Prática
+
+# Cascading Style Sheets
+
+- `express.static` - serve conteúdos estático
+- _Cascading Style Sheets (CSS)_
+  - Linguagem de apresentação para definir a aparência do conteúdo
+  - CSS: Regra, _Selector_, _Properties_ e _Values_
+  - Sintaxe: `selector { propriedade:valor; ...}`
+  - Seletores simples:
+    - Tipo (elemento): `p`
+    - Classe: `.someClass`
+    - Id: `#someId`
+  - Seletores Combinados
+    - Descendentes: `p span`
+    - Filhos: `p > span`
+- Bootstrap
+- Handlebars - layout.hbs e {{{body}}}
+
+**Recursos**
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+- [CSS Selectors](https://www.w3schools.com/cssref/css_selectors.asp)
+- [CSS Properties](https://www.w3schools.com/cssref/)
+- [Bootstrap](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+
+---
+
+# Express Middlewares, Cookies e Estado de sessão
+
+- _Middlewares_
+    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    - função com o descritor `(req, resp, next) => void`
+    - Podem realizar as seguintes tarefas:
+      - Executar código
+      - Alterar os objetos `Request` e `Response`
+      - Terminar o pedido (enviando a resposta)
+      - Invocar o _middleware_ seguinte
+
+- _Cookies_
+   - Request header `Cookie`
+   - Response header `Set-Cookie`
+   - Atributos: `Expire`, `path`, etc.
+   - Módulo `cookie-parser`
+   - Exemplo de utilização de cookies - cesto de compras
+
+- Módulo _expressSession_
+   - Exemplo de utilização com o cesto de compras
+
+
+# Módulo Passport
+
+- Passport middlewares
+   - `passport.initialize()`
+   - `passport.session()`
+
+- Functions
+  - login and logout
+  - serialize and deserialize
 
 
 
