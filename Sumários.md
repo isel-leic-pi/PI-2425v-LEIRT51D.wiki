@@ -1,13 +1,13 @@
-# Apresentação - 9/9/2024
+# Apresentação 
 
-- Apresentação da disciplina de Programação na Internet - PI
+- Apresentação da disciplina Introdução à Programação na Web - IPW
 - Modo de funcionamento da UC
 - Moodle
   - Informação institucional  
   - Divulgação de Mensagens
   - Publicação de notas
 * Slack
-  * No nome de utilizador, usar primeiro e último nome seguido da turma, entre parênteses (e.g. "Filipe Freitas (leic32d)").
+  * No nome de utilizador, usar primeiro e último nome seguido da turma, entre parênteses (e.g. "Filipe Freitas (leic31d)").
   * [*Workspace* da Unidade Curricular](https://join.slack.com/t/iselleicipwpi-4up8525/shared_invite/zt-2qe0b7uxj-Qjtr5rt3Wl3_V7JDQ4UHFA)
 
 - Regras de avaliação
@@ -15,12 +15,13 @@
 
 ---
 
-# Git, GitHub - 13/9/2024
+# Git, GitHub 
 
 - Comandos - init, status, add, commit, push, pull 
 
 ---
-# Enquadramento da UC de PI. Linguagem JavaScript - 16/9/2024
+
+# Enquadramento da UC de IPW. Linguagem JavaScript 
 
 - World Wide Web (WWW)
   - História
@@ -93,7 +94,7 @@
 
 ---
 
-# Linguagem JavaScript: Funções Continuação - 27/9/2024
+# Linguagem JavaScript: Funções Continuação
 
 - Higher-Order Functions
 
@@ -127,7 +128,7 @@ prototype chain
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
-# Node.js: Introdução - 27/9/2024
+# Node.js: Introdução 
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -169,13 +170,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Exemplo de bloqueio da thread principal Node.js
 - _callback_ `(err, data) => {...}`
 
----
-**Recursos**
- - [Mocha](https://mochajs.org)
- - [Chai](https://www.chaijs.com)
-
-# Aula Prática - Promises - 30/9/2024
-
 - Modelos assíncronos:
   1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
   2. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
@@ -189,11 +183,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Modo assíncrono com callback
   - Modo assíncrono com `Promise
 
----
 **Recursos**
+ - [Mocha](https://mochajs.org)
+ - [Chai](https://www.chaijs.com)
  - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
----
+# URIs e Protocolo HTTP
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
   - URN (Uniform Resource Name) - Identifica o recurso por nome
@@ -233,30 +228,13 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Pedidos HTTP GET usando Promises 
 
-# Promises, World Wide Web, URIs, Protocolo HTTP - 14/9/2024
 
-- Interface de `Promise`
-  
-  - Criação de uma Promise resolvida: `Promise.resolve`
-  - Criação de uma Promise rejeitada: `Promise.reject`
-  - Criação de uma Promise que se resolve quando todas as promises passadas como argumento estiverem resolvidas: `Promise.all()`
+# Aula prática  
 
----
+# Aula prática 
 
-**Recursos**
 
-- [Promise](https://devdocs.io/javascript-promise/)
-- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
-  - Capítulo 7 - Simplifying Code Flows with Promises
-
-## Async/Await
-
-  - `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
-  - O código que fica a seguir a um `await` é executado na continuação da Promise
-  - `await`só pode ser chamado em funções `async`
-  - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
-
-## World Wide Web, URIs, Protocolo HTTP (Continuação)
+# World Wide Web, URIs, Protocolo HTTP (Continuação) - 16/10/2024
 
 - _World Wide Web_
   - Perspetiva Histórica
@@ -353,7 +331,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
-# ElasticSearch Web API - 18/10/2024
+# ElasticSearch Web API 
 
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -383,7 +361,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
-# Módulo Express - 21-10-2024
+# Aula prática
+
+# Módulo Express
 
 - Utilização do módulo 'express' para implementação de um servidor HTTP
 
@@ -413,6 +393,28 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Express](https://expressjs.com)
 
+# Desenho e implementação duma Web API 
+
+- Desenho e documentação duma Web API para gestão de tarefas
+- Swagger
+- Divisão nos módulos
+  - server.js
+  - tasks-web-api.js
+  - tasks-services.js
+  - tasks-db-mem.js
+- Implementação em memória - tasks-db-mem.js
+
+
+# Aula prática
+
+
+# Continuação da implementação da Web API
+
+- Tratamento de erros
+- Introdução de utilizadores
+- Token Authentication
+- Testes Unitários com Promises
+
 # Linguagem HTML
 
 - _Hypertext Markup Language (HTML)_
@@ -422,11 +424,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Estrutura base de um Documento HTML:
     - `<!DOCTYPE html>`
     - `<html>`
-    - `<head>`
     - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
   - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
   - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
   - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+# Aula prática
 
 # Handlebars
 
@@ -445,11 +450,19 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 [Handlebars](https://github.com/pillarjs/hbs)
 
-# HTML Forms
+# Continuação da aula anterior
+
+- HTML Forms
  - Content-Type: application/x-www-form-urlencoded
  - `express.urlencoded` middleware 
  - Post/Redirect/Get - ver tasks-web-ui.js
- 
+ - Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
+ - Aula Prática
+
+# Aula prática
+
 # Cascading Style Sheets
 
 - `express.static` - serve conteúdos estático
@@ -476,7 +489,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-# Express Middlewares, Cookies e Estado de sessão
+# Express Middlewares
 
 - _Middlewares_
     - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
@@ -486,6 +499,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
       - Alterar os objetos `Request` e `Response`
       - Terminar o pedido (enviando a resposta)
       - Invocar o _middleware_ seguinte
+
+# Aula Prática
+
+# Aula Prática
+
+# Cookies e Estado de sessão
 
 - _Cookies_
    - Request header `Cookie`
@@ -507,6 +526,56 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Functions
   - login and logout
   - serialize and deserialize
+
+- Exemplo de uso do passport
+
+# Aula prática
+
+# JavaScript no browser. Document Object Model
+
+- Document Object Model (DOM)
+  - Define a estrutura lógica, forma de acesso e manipulação de documentos.
+  - Obter elementos. `document`: 
+    - `document::getElementById()`, `document::querySelector()` e `document::querySelectorAll()`
+  - `document.body`
+  - Propriedade DOM de manipulação de elementos: 
+    - `innerHtml` -- `String` com conteúdo HTML dos elementos descendentes
+    - `innerText` -- `String` com apenas com o texto (sem HTML) dos elementos descendentes
+ 
+    - Eventos DOM
+
+    ```javascript
+        interface EventTarget: Node {
+            void  addEventListener(String type, EventListener listener);
+        }
+    ```
+
+- Fetch API
+  - Interface assíncrona baseada em Promises para obter recursos da rede
+  - Disponível em todos os web browsers (atuais), através da função global `fetch()` presente no objeto global
+  - Utilização básica:
+
+  ```javascript
+  fetch('http://localhost:8080/tasks')
+    .then(function(response) {
+      return response.json();
+    })
+    .then(function(tasks) {
+      console.log(JSON.stringify(tasks));
+    });
+  ```
+
+- Exemplos na aplicação de tarefas
+  - Remoção duma tarefa 
+  - Alterar uma tarefa
+
+**Recursos**
+
+- [Introduction](https://devdocs.io/dom/document_object_model/introduction)
+- [DOM Events](https://devdocs.io/dom/document_object_model/events)
+
+# Aula prática
+
 
 
 
