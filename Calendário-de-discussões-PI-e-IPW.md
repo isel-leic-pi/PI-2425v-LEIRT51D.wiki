@@ -32,5 +32,4 @@
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - available, edit with group number and student numbers.
-- 12:00-13:00 - available, edit with group number and student numbers.
-
+- 12:00-13:00 - LEIRT-G02 - 49852, 49323
