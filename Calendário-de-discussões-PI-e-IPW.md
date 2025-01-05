@@ -13,21 +13,21 @@
 - 11:00-12:00 - LEIRT-G12 - 50857, 50874, 50881
 - 12:00-13:00 - available, edit with group number and student numbers.
 
-# Friday, 2023-02-17
+# Friday, 2023-01-17
 
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - LEIRT-G08 - 49841, 49825
 - 12:00-13:00 - available, edit with group number and student numbers.
 
-# Tuesday, 2023-02-21
+# Tuesday, 2023-01-21
 
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - available, edit with group number and student numbers.
 - 12:00-13:00 - available, edit with group number and student numbers.
 
-# Wednesday, 2023-02-22
+# Wednesday, 2023-01-22
 
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
