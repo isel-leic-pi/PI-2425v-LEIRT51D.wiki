@@ -3,7 +3,7 @@
 - 8:00-9:00 - LEIC-G00 - 11111, 22222, 33333
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
-- 11:00-12:00 - available, edit with group number and student numbers.
+- 11:00-12:00 - LEIC31D-G06 - 50527, 50451, 50519
 - 12:00-13:00 - LEIC31D-G12 - 53040, 53168
 
 # Thursday, 2025-01-16
