@@ -1,4 +1,4 @@
-# Thursday, 2024-01-09
+# Thursday, 2025-01-09
 
 - 8:00-9:00 - LEIC-G00 - 11111, 22222, 33333
 - 9:00-10:00 - available, edit with group number and student numbers.
@@ -6,28 +6,28 @@
 - 11:00-12:00 - available, edit with group number and student numbers.
 - 12:00-13:00 - available, edit with group number and student numbers.
 
-# Thursday, 2024-01-16
+# Thursday, 2025-01-16
 
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - LEIRT-G12 - 50857, 50874, 50881
 - 12:00-13:00 - available, edit with group number and student numbers.
 
-# Friday, 2024-01-17
+# Friday, 2025-01-17
 
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - LEIRT-G08 - 49841, 49825
 - 12:00-13:00 - available, edit with group number and student numbers.
 
-# Tuesday, 2024-01-21
+# Tuesday, 2025-01-21
 
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - available, edit with group number and student numbers.
 - 12:00-13:00 - available, edit with group number and student numbers.
 
-# Wednesday, 2024-01-22
+# Wednesday, 2025-01-22
 
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
