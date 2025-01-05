@@ -25,7 +25,7 @@
 - 9:00-10:00 - available, edit with group number and student numbers.
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - available, edit with group number and student numbers.
-- 12:00-13:00 - available, edit with group number and student numbers.
+- 12:00-13:00 - LEIRT-G10 - 50865, 50884
 
 # Wednesday, 2025-01-22
 
