@@ -1,8 +1,10 @@
+More dates will be available soon.
+
 # Thursday, 2025-01-09
 
 - 8:00-9:00 - LEIC-G00 - 11111, 22222, 33333
-- 9:00-10:00 - Locked - Talk with teacher
-- 10:00-11:00 - Locked - Talk with teacher
+- 9:00-10:00 - Reserved
+- 10:00-11:00 - Reserved
 - 11:00-12:00 - LEIC31D-G06 - 50527, 50451, 50519
 - 12:00-13:00 - LEIC31D-G12 - 53040, 53168
 
