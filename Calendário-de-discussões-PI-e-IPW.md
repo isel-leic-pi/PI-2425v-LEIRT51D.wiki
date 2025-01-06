@@ -16,7 +16,7 @@
 - 12:00-13:00 - LEIC31D-G04-52079,51672
 # Friday, 2025-01-17
 
-- 9:00-10:00 - available, edit with group number and student numbers.
+- 9:00-10:00 - LEIRT - G07 - 49836, 49839
 - 10:00-11:00 - available, edit with group number and student numbers.
 - 11:00-12:00 - LEIRT-G08 - 49841, 49825
 - 12:00-13:00 - LEIRT-G14 - 48713, 48711, 48980
