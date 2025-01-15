@@ -40,6 +40,6 @@
 # Thurdsday, 2025-01-23
 
 - 9:00-10:00 - LEIRT - G01 - 50870, 50879, 51011.
-- 10:00-11:00 - LEIC31D-G11 
+- 10:00-11:00 - LEIC31D-G11 - 51496, 24409
 - 11:00-12:00 - available, edit with group number and student numbers.
 - 12:00-13:00 - available, edit with group number and student numbers.
