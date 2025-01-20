@@ -26,7 +26,7 @@
 
 - 9:00-10:00 - LEIC31D- G09-50483,50662 .
 - 10:00-11:00 - LEIC31D-G03 - 51752, 51755, 50467
-- 11:00-12:00 - LEIRT-G05 - 49840 ---
+- 11:00-12:00 - Reserved
 - 12:00-13:00 - LEIRT-G10 - 50865, 50884
 - 13:30-14:30 - LEIRT-G14 - 48713, 48711, 48980
 
@@ -44,6 +44,7 @@
 - 10:00-11:00 - LEIC31D-G11 - 51496, 24409
 - 11:00-12:00 - LEIRT - G06 - 50882, 50876
 - 12:00-13:00 - LEIC31D-G07 - 51607, 51562, 50548
+- 13:30-14:30 - LEIRT-G05 - 49840
 
 
 # Friday, 2025-01-24
@@ -52,3 +53,15 @@
 - 10:00-11:00 - LEIC31D - G2 - 51007, 51405, 51703
 - 11:00-12:00 - LEIC31D - G14 - 50511, 50491.
 - 12:00-13:00 - LEIRT - G13 - 49843, 49846
+
+# Monday, 2025-01-27
+
+- 9:00-10:00 - available, edit with group number and student numbers
+- 10:00-11:00 - available, edit with group number and student numbers
+- 11:00-12:00 - available, edit with group number and student numbers
+
+# Wednesday, 2025-01-29
+
+- 10:00-11:00 - available, edit with group number and student numbers
+- 11:00-12:00 - available, edit with group number and student numbers
+- 12:00-13:00 - available, edit with group number and student numbers
