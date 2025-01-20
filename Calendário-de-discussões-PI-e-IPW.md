@@ -44,3 +44,11 @@
 - 10:00-11:00 - LEIC31D-G11 - 51496, 24409
 - 11:00-12:00 - LEIRT - G06 - 50882, 50876
 - 12:00-13:00 - LEIC31D-G07 - 51607, 51562, 50548
+
+
+# Friday, 2025-01-24
+
+- 9:00-10:00 - available, edit with group number and student numbers
+- 10:00-11:00 - available, edit with group number and student numbers
+- 11:00-12:00 - available, edit with group number and student numbers
+- 12:00-13:00 - available, edit with group number and student numbers
