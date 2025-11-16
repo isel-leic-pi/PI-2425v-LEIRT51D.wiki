@@ -1,8 +1,8 @@
 # JavaScript Exercises
 
-## 1. Working with Objects and Arrays
+## 1. Working with Objects and Arrays, implement the following functions:
 
-### 1.1 `showProperties(obj)`
+### 1.1 `function showProperties(obj)`
 
 Receives an object `obj`.
 Shows in the console the name and type of each property in the object.
@@ -21,7 +21,7 @@ showProperties(o)
 
 ---
 
-### 1.2 `executeFunctions(funcArray)`
+### 1.2 `function executeFunctions(funcArray)`
 
 Receives an array `funcArray`.
 Executes all functions present in the array, assuming they do not receive parameters.
@@ -40,7 +40,7 @@ executeFunctions([sayHi, sayBye])
 
 ---
 
-### 1.3 `filterProduct(products, minPrice)`
+### 1.3 `function filterProduct(products, minPrice)`
 
 Receives an array `products` (objects with at least a `price` property) and a number `minPrice`.
 Returns a new array containing only the products whose price is greater than `minPrice`.
@@ -63,7 +63,7 @@ const expensive = filterProduct(products, 4)
 
 ---
 
-### 1.4 `mapProduct(products)`
+### 1.4 `function mapProduct(products)`
 
 Receives an array `products`.
 Returns a new array containing only the names of the products.
@@ -83,7 +83,7 @@ const names = mapProduct(products)
 
 ---
 
-### 1.5 `reduceProduct(products)`
+### 1.5 `function reduceProduct(products)`
 
 Receives an array `products`.
 Returns the total sum of the prices of all products.
@@ -102,7 +102,7 @@ const total = reduceProduct(products)
 ```
 
 
-### 1.6 `filterProperties(propNames,obj)`
+### 1.6 `function filterProperties(propNames,obj)`
 
 Receives a string array in `propNames` and an object in `obj`.  
 Returns a new object with the properties from `obj` whose names are present in `propNames`.  
@@ -117,7 +117,7 @@ const props = ['b', 'd', 'g', 'a']
 const oFiltered = filterProperties(props, o)
 // oFiltered: {a: 1, b: 'Thor', d: {x: 10}}
 ```
-### 1.7 `filterPropertiesN(propNames,objs)`
+### 1.7 `function filterPropertiesN(propNames,objs)`
 
 Receives a string array in `propNames` and an object array in `objs`.  
 Returns a new object array with objects produced by applying the `filterProperties` function with `propNames` to each object in `objs`.
