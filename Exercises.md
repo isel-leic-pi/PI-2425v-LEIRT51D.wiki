@@ -159,7 +159,7 @@ The tests should verify that the function behaves correctly with various inputs,
 
 ---
 
-## 2. Console Customization
+## 3. Console Customization
 
 Write a JavaScript function that overrides the default `console.log` behavior so that every message logged to the console is automatically prefixed with the current date and time.  
 
