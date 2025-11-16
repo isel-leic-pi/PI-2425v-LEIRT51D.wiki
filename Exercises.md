@@ -145,9 +145,21 @@ const objsFiltered = filterPropertiesN(props, objs)
 
    ```
 
-## 2. Console Customization
+## 2. Modularity and Testing
 
-### 2.1 Override `console.log`
+### 2.1 ECMAScript Module
+
+Include the two functions from **Exercise 1.6 and 1.7** in an **ECMAScript module** so that they can be imported and reused.  
+Create a separate module containing example code that imports this module and demonstrates how to call the functions.  
+
+### 2.2 Unit Tests with Mocha
+
+Write a set of **unit tests** for the function in **Exercise 1.7** using the **Mocha** testing framework.  
+The tests should verify that the function behaves correctly with various inputs, including edge cases.
+
+---
+
+## 2. Console Customization
 
 Write a JavaScript function that overrides the default `console.log` behavior so that every message logged to the console is automatically prefixed with the current date and time.  
 
@@ -163,16 +175,3 @@ Output:
 Mon Sep 15 2025 10:42:30 GMT+0000 (Coordinated Universal Time) - Hello, world!
 ```
 
-## 3. Modularity and Testing
-
-### 3.1 ECMAScript Module
-
-Include the two functions from **Exercise 1.6 and 1.7** in an **ECMAScript module** so that they can be imported and reused.  
-Create a separate module containing example code that imports this module and demonstrates how to call the functions.  
-
-### 3.2 Unit Tests with Mocha
-
-Write a set of **unit tests** for the function in **Exercise 1.7** using the **Mocha** testing framework.  
-The tests should verify that the function behaves correctly with various inputs, including edge cases.
-
----
